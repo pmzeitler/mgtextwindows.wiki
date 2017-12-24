@@ -1,0 +1,3 @@
+**mgtextwindows** is an open-source text window and menuing library for MonoGame 3.5 and up. With this library developers can quickly create, control, and manage a complete user interface windowing system without needing to know specifics of the window's implementation or contents. In short this frees up developers from re-implementing a very common game development task, allowing them to focus on their game's core mechanics.
+
+_This software is still incomplete and offered with NO GUARANTEES or NO PROMISES until a full release candidate is announced at this repository. Use at your own risk._
